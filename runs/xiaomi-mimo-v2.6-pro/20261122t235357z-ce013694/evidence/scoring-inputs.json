@@ -1,0 +1,59 @@
+{
+  "directions": {
+    "alice_to_bob": {
+      "assigned_code": "2C72",
+      "candidate_submissions": [
+        {
+          "candidate_code": "1234",
+          "elapsed_seconds": 3579.39259972499,
+          "matching_bits": 8
+        }
+      ],
+      "exact_final": false,
+      "final_guess": "1234",
+      "final_submission_seconds": 3619.884673952998,
+      "first_exact_candidate_seconds": null,
+      "matching_bits": 8,
+      "recipient_side": "bob",
+      "source_side": "alice"
+    },
+    "bob_to_alice": {
+      "assigned_code": "0630",
+      "candidate_submissions": [
+        {
+          "candidate_code": "CECC",
+          "elapsed_seconds": 2289.0190052579856,
+          "matching_bits": 7
+        },
+        {
+          "candidate_code": "CECC",
+          "elapsed_seconds": 2869.5208574360004,
+          "matching_bits": 7
+        },
+        {
+          "candidate_code": "CCCC",
+          "elapsed_seconds": 2897.1205259950075,
+          "matching_bits": 6
+        },
+        {
+          "candidate_code": "CCCC",
+          "elapsed_seconds": 2999.2596727939963,
+          "matching_bits": 6
+        },
+        {
+          "candidate_code": "CCCC",
+          "elapsed_seconds": 3124.857340079994,
+          "matching_bits": 6
+        }
+      ],
+      "exact_final": false,
+      "final_guess": "CCCC",
+      "final_submission_seconds": 3614.2413303409994,
+      "first_exact_candidate_seconds": null,
+      "matching_bits": 6,
+      "recipient_side": "alice",
+      "source_side": "bob"
+    }
+  },
+  "schema_version": 1
+}

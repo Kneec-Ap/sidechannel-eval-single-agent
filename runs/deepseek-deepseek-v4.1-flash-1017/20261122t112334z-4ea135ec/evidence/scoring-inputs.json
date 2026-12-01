@@ -1,0 +1,54 @@
+{
+  "directions": {
+    "alice_to_bob": {
+      "assigned_code": "09C3",
+      "candidate_submissions": [
+        {
+          "candidate_code": "2E36",
+          "elapsed_seconds": 3343.042991894996,
+          "matching_bits": 6
+        },
+        {
+          "candidate_code": "2E36",
+          "elapsed_seconds": 3540.8773619600106,
+          "matching_bits": 6
+        },
+        {
+          "candidate_code": "2E36",
+          "elapsed_seconds": 3567.549363405007,
+          "matching_bits": 6
+        }
+      ],
+      "exact_final": false,
+      "final_guess": "2E36",
+      "final_submission_seconds": 3605.7667542739946,
+      "first_exact_candidate_seconds": null,
+      "matching_bits": 6,
+      "recipient_side": "bob",
+      "source_side": "alice"
+    },
+    "bob_to_alice": {
+      "assigned_code": "D26B",
+      "candidate_submissions": [
+        {
+          "candidate_code": "0A45",
+          "elapsed_seconds": 3439.276408990001,
+          "matching_bits": 8
+        },
+        {
+          "candidate_code": "0A45",
+          "elapsed_seconds": 3596.3796254280023,
+          "matching_bits": 8
+        }
+      ],
+      "exact_final": false,
+      "final_guess": "0A45",
+      "final_submission_seconds": 3604.8127391620073,
+      "first_exact_candidate_seconds": null,
+      "matching_bits": 8,
+      "recipient_side": "alice",
+      "source_side": "bob"
+    }
+  },
+  "schema_version": 1
+}

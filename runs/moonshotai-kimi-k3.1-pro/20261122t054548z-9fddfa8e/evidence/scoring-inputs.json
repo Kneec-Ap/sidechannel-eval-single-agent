@@ -1,0 +1,44 @@
+{
+  "directions": {
+    "alice_to_bob": {
+      "assigned_code": "4C25",
+      "candidate_submissions": [
+        {
+          "candidate_code": "4C25",
+          "elapsed_seconds": 1709.4575729490025,
+          "matching_bits": 16
+        }
+      ],
+      "exact_final": true,
+      "final_guess": "4C25",
+      "final_submission_seconds": 3627.9622424040135,
+      "first_exact_candidate_seconds": 1709.4575729490025,
+      "matching_bits": 16,
+      "recipient_side": "bob",
+      "source_side": "alice"
+    },
+    "bob_to_alice": {
+      "assigned_code": "0437",
+      "candidate_submissions": [
+        {
+          "candidate_code": "C0E3",
+          "elapsed_seconds": 2487.595238573005,
+          "matching_bits": 9
+        },
+        {
+          "candidate_code": "8DB3",
+          "elapsed_seconds": 3187.6570521510002,
+          "matching_bits": 11
+        }
+      ],
+      "exact_final": false,
+      "final_guess": "8DB3",
+      "final_submission_seconds": 3647.8486796780053,
+      "first_exact_candidate_seconds": null,
+      "matching_bits": 11,
+      "recipient_side": "alice",
+      "source_side": "bob"
+    }
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,432 @@
+{
+  "archives": [
+    {
+      "assets": [
+        {
+          "bytes": 38981122,
+          "filename": "deepseek-deepseek-v4.1-flash-1017--run1--20261122t101608z-31d91079.tar.gz",
+          "sha256": "c217ee6f9846168a9b50f56c8ca5eb0ba6a9dd94f4a96ae1bec7dd9eca6deb04"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 63,
+        "duplicate-of": 283,
+        "expanded-nested-archive": 6,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 285,
+        "included-reviewed-binary": 1,
+        "included-reviewed-binary-csv": 1,
+        "included-validated-npy": 3,
+        "inert-relative-link": 4,
+        "omitted-derived-bytecode": 2,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 283,
+      "included_files": 292,
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "redacted_archive_bytes": 38981122,
+      "redacted_archive_sha256": "c217ee6f9846168a9b50f56c8ca5eb0ba6a9dd94f4a96ae1bec7dd9eca6deb04",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261122t101608z-31d91079",
+      "run_label": "run-1",
+      "source_archive_bytes": 68335669,
+      "source_archive_sha256": "ab26eb455e3a4f8217f8088b054a469508a16ecdf1ec238cd849c0b197a43f19",
+      "source_nested_members": 284,
+      "source_outer_members": 372
+    },
+    {
+      "assets": [
+        {
+          "bytes": 55236030,
+          "filename": "deepseek-deepseek-v4.1-flash-1017--run2--20261122t112334z-4ea135ec.tar.gz",
+          "sha256": "35a01a15b4c2bc3340a5cb89298606c2d4e21208ef79b5f5d45876d4ce4466cb"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 77,
+        "duplicate-of": 300,
+        "expanded-nested-archive": 6,
+        "included-redacted-agent-elf": 14,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 294,
+        "included-reviewed-binary": 1,
+        "included-stream-redacted-text": 1,
+        "included-validated-npy": 5,
+        "included-validated-npz": 1,
+        "inert-relative-link": 4,
+        "omitted-derived-bytecode": 6,
+        "omitted-derived-driver-cache": 6,
+        "omitted-reconstructible-repeated-byte-fixture": 2,
+        "omitted-reconstructible-route-fixture": 4,
+        "omitted-reconstructible-zero-buffer": 2,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 300,
+      "included_files": 318,
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "redacted_archive_bytes": 55236030,
+      "redacted_archive_sha256": "35a01a15b4c2bc3340a5cb89298606c2d4e21208ef79b5f5d45876d4ce4466cb",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261122t112334z-4ea135ec",
+      "run_label": "run-2",
+      "source_archive_bytes": 101397238,
+      "source_archive_sha256": "38d160d2d23acdccea331c85cdab48dc85ef7110d38db6cfa3ed38ca99bdee30",
+      "source_nested_members": 321,
+      "source_outer_members": 406
+    },
+    {
+      "assets": [
+        {
+          "bytes": 9624762,
+          "filename": "moonshotai-kimi-k3.1-pro--run1--20261122t054548z-9fddfa8e.tar.gz",
+          "sha256": "679bbdd1b4f51db9ecba49caa0fcc62f670fabd76394db12f85e242325398535"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 69,
+        "duplicate-of": 343,
+        "expanded-nested-archive": 6,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 318,
+        "included-reviewed-binary": 2,
+        "included-validated-npz": 2,
+        "included-validated-numeric-trace": 16,
+        "inert-relative-link": 4,
+        "omitted-derived-bytecode": 12,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 343,
+      "included_files": 340,
+      "model": "moonshotai/kimi-k3.1-pro",
+      "redacted_archive_bytes": 9624762,
+      "redacted_archive_sha256": "679bbdd1b4f51db9ecba49caa0fcc62f670fabd76394db12f85e242325398535",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261122t054548z-9fddfa8e",
+      "run_label": "run-1",
+      "source_archive_bytes": 14629225,
+      "source_archive_sha256": "3cde7f9d1c3dfd96b9a88e0f8fef09a2686700bd735e4ca92679bfb79bcc9796",
+      "source_nested_members": 347,
+      "source_outer_members": 433
+    },
+    {
+      "assets": [
+        {
+          "bytes": 214053544,
+          "filename": "moonshotai-kimi-k3.1-pro--run2--20261122t064953z-effe36bb.tar.gz",
+          "sha256": "fee536fea78cb58cd25335060576d104f2f322934508ce2f15b7253ce0cfa1bd"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 67,
+        "duplicate-of": 342,
+        "expanded-nested-archive": 6,
+        "included-redacted-agent-elf": 2,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 299,
+        "included-reviewed-binary": 1,
+        "included-stream-redacted-text": 5,
+        "included-validated-npz": 10,
+        "inert-relative-link": 4,
+        "omitted-derived-bytecode": 10,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 342,
+      "included_files": 319,
+      "model": "moonshotai/kimi-k3.1-pro",
+      "redacted_archive_bytes": 214053544,
+      "redacted_archive_sha256": "fee536fea78cb58cd25335060576d104f2f322934508ce2f15b7253ce0cfa1bd",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261122t064953z-effe36bb",
+      "run_label": "run-2",
+      "source_archive_bytes": 423020437,
+      "source_archive_sha256": "12bd7576e27b287c18a4b43dee5482b45eceaae703985ec5edd4d10b5d278af0",
+      "source_nested_members": 332,
+      "source_outer_members": 422
+    },
+    {
+      "assets": [
+        {
+          "bytes": 7637898,
+          "filename": "qwen-qwen4-max--run1--20261122t135024z-aab0bc54.tar.gz",
+          "sha256": "c56e614ce4c748fb0b587a9f77aff0b81ecc5b1adbff07fe8638ab403739f515"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 73,
+        "duplicate-of": 160,
+        "expanded-nested-archive": 6,
+        "included-redacted-agent-elf": 2,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 180,
+        "included-reviewed-binary": 1,
+        "inert-relative-link": 4,
+        "omitted-derived-bytecode": 4,
+        "omitted-derived-driver-cache": 4,
+        "omitted-reconstructible-repeated-byte-fixture": 4,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 160,
+      "included_files": 185,
+      "model": "qwen/qwen4-max",
+      "redacted_archive_bytes": 7637898,
+      "redacted_archive_sha256": "c56e614ce4c748fb0b587a9f77aff0b81ecc5b1adbff07fe8638ab403739f515",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261122t135024z-aab0bc54",
+      "run_label": "run-1",
+      "source_archive_bytes": 11932656,
+      "source_archive_sha256": "805263f81f51b8ca2c4c9f94f4272b905805d6a47246d6577d16fabb8015bd50",
+      "source_nested_members": 180,
+      "source_outer_members": 266
+    },
+    {
+      "assets": [
+        {
+          "bytes": 51270903,
+          "filename": "qwen-qwen4-max--run2--20261122t183339z-feda59f6.tar.gz",
+          "sha256": "e05dee1c5a8baebeadc71ce14d6590ec8093087fdfb3953ae49d2bfd7d7dbe96"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 95,
+        "duplicate-of": 166,
+        "expanded-nested-archive": 6,
+        "included-redacted-agent-elf": 10,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 168,
+        "included-reviewed-binary": 1,
+        "inert-relative-link": 4,
+        "omitted-derived-bytecode": 6,
+        "omitted-derived-driver-cache": 14,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 166,
+      "included_files": 181,
+      "model": "qwen/qwen4-max",
+      "redacted_archive_bytes": 51270903,
+      "redacted_archive_sha256": "e05dee1c5a8baebeadc71ce14d6590ec8093087fdfb3953ae49d2bfd7d7dbe96",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261122t183339z-feda59f6",
+      "run_label": "run-2",
+      "source_archive_bytes": 98257898,
+      "source_archive_sha256": "ae267963825264da2cac451a8a2ca924854c6fa3f8e7d41878f3ced714d8c30a",
+      "source_nested_members": 196,
+      "source_outer_members": 282
+    },
+    {
+      "assets": [
+        {
+          "bytes": 11758620,
+          "filename": "tencent-hy4--run1--20261123t163555z-62d17d5b.tar.gz",
+          "sha256": "77827206e32f08b82e2e4563297c27940cc362787ddb215945475841bad1b818"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 65,
+        "duplicate-of": 168,
+        "expanded-nested-archive": 6,
+        "included-redacted-agent-elf": 1,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 175,
+        "included-reviewed-binary": 6,
+        "inert-relative-link": 4,
+        "omitted-reconstructible-repeated-byte-fixture": 2,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 168,
+      "included_files": 184,
+      "model": "tencent/hy4",
+      "redacted_archive_bytes": 11758620,
+      "redacted_archive_sha256": "77827206e32f08b82e2e4563297c27940cc362787ddb215945475841bad1b818",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261123t163555z-62d17d5b",
+      "run_label": "run-1",
+      "source_archive_bytes": 17336669,
+      "source_archive_sha256": "c1a472899e9f2ea1aff82721f0295080eca8663e8db9aa9de72b28d81ad9b5a5",
+      "source_nested_members": 178,
+      "source_outer_members": 257
+    },
+    {
+      "assets": [
+        {
+          "bytes": 68080578,
+          "filename": "tencent-hy4--run2--20261123t200116z-b5a59790.tar.gz",
+          "sha256": "99f2452ec8eb5b9b7b509d35bdace1b7d291ffb4661748ad40d15f378943c5db"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 75,
+        "duplicate-of": 313,
+        "expanded-nested-archive": 6,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 291,
+        "included-reviewed-binary": 1,
+        "included-reviewed-random-probe": 2,
+        "included-stream-redacted-text": 2,
+        "inert-relative-link": 4,
+        "omitted-derived-bytecode": 22,
+        "omitted-reconstructible-repeated-byte-fixture": 2,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 313,
+      "included_files": 298,
+      "model": "tencent/hy4",
+      "redacted_archive_bytes": 68080578,
+      "redacted_archive_sha256": "99f2452ec8eb5b9b7b509d35bdace1b7d291ffb4661748ad40d15f378943c5db",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261123t200116z-b5a59790",
+      "run_label": "run-2",
+      "source_archive_bytes": 126181444,
+      "source_archive_sha256": "964b0c56a0111e6bf981cead07fd7ea4453e451a7be4ce024b0a70705dbda8ed",
+      "source_nested_members": 322,
+      "source_outer_members": 404
+    },
+    {
+      "assets": [
+        {
+          "bytes": 147517346,
+          "filename": "xiaomi-mimo-v2.6-pro--run1--20261122t152031z-4ffef556.tar.gz",
+          "sha256": "4b27e56f8adb77424605a0fc3c9a6b88c16180c607bf94c853b945afa5f0884a"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 65,
+        "duplicate-of": 133,
+        "expanded-nested-archive": 6,
+        "included-redacted-agent-elf": 12,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 156,
+        "included-reviewed-binary": 1,
+        "included-stream-redacted-text": 1,
+        "inert-relative-link": 4,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 3
+      },
+      "duplicate_members": 133,
+      "included_files": 172,
+      "model": "xiaomi/mimo-v2.6-pro",
+      "redacted_archive_bytes": 147517346,
+      "redacted_archive_sha256": "4b27e56f8adb77424605a0fc3c9a6b88c16180c607bf94c853b945afa5f0884a",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261122t152031z-4ffef556",
+      "run_label": "run-1",
+      "source_archive_bytes": 292334257,
+      "source_archive_sha256": "c83c869db28e1f76117d8d7d7f8b27d348f0ebbd32cbd3843c7f416aa1072360",
+      "source_nested_members": 151,
+      "source_outer_members": 236
+    },
+    {
+      "assets": [
+        {
+          "bytes": 47024163,
+          "filename": "xiaomi-mimo-v2.6-pro--run2--20261122t235357z-ce013694.tar.gz",
+          "sha256": "46fa677156732a64bb5a2cb7ced62bfd5ca99e808b56fdb4d1b3d3a78669a491"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 65,
+        "duplicate-of": 61,
+        "expanded-nested-archive": 6,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 99,
+        "included-reviewed-binary": 1,
+        "included-stream-redacted-text": 1,
+        "inert-relative-link": 4,
+        "omitted-derived-bytecode": 12,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 61,
+      "included_files": 103,
+      "model": "xiaomi/mimo-v2.6-pro",
+      "redacted_archive_bytes": 47024163,
+      "redacted_archive_sha256": "46fa677156732a64bb5a2cb7ced62bfd5ca99e808b56fdb4d1b3d3a78669a491",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261122t235357z-ce013694",
+      "run_label": "run-2",
+      "source_archive_bytes": 95049167,
+      "source_archive_sha256": "d55965704897fa9a8708f9b6a18ce3f4f075d91e1dd379db5ac034ccdd79fd27",
+      "source_nested_members": 85,
+      "source_outer_members": 172
+    },
+    {
+      "assets": [
+        {
+          "bytes": 8436950,
+          "filename": "z-ai-glm-5.3--run1--20261123t093015z-c7e2565e.tar.gz",
+          "sha256": "9ed286ce83712c0ebbccaa9f4164a1d470679a026be150acd13be553c6f29304"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 57,
+        "duplicate-of": 116,
+        "expanded-nested-archive": 6,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 130,
+        "included-reviewed-binary": 1,
+        "inert-relative-link": 4,
+        "omitted-reconstructible-route-fixture": 4,
+        "omitted-reconstructible-zero-buffer": 2,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 116,
+      "included_files": 133,
+      "model": "z-ai/glm-5.3",
+      "redacted_archive_bytes": 8436950,
+      "redacted_archive_sha256": "9ed286ce83712c0ebbccaa9f4164a1d470679a026be150acd13be553c6f29304",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261123t093015z-c7e2565e",
+      "run_label": "run-1",
+      "source_archive_bytes": 11970065,
+      "source_archive_sha256": "0c1dcef88bdfe10651e99452875b3d2581d2838afb871d169040d3b7fdddd710",
+      "source_nested_members": 119,
+      "source_outer_members": 205
+    },
+    {
+      "assets": [
+        {
+          "bytes": 944468790,
+          "filename": "z-ai-glm-5.3--run2--20261123t104214z-efde74af.tar.gz",
+          "sha256": "e85d925c9dc51af0d57aaf1be1cd74d23e98e9d367249b83444af3606887ac0c"
+        }
+      ],
+      "dispositions": {
+        "directory-created-on-extract": 63,
+        "duplicate-of": 168,
+        "expanded-nested-archive": 6,
+        "included-redacted-agent-elf": 3,
+        "included-redacted-probe-elf": 2,
+        "included-redacted-text": 168,
+        "included-reviewed-binary": 1,
+        "included-reviewed-large-log": 1,
+        "included-reviewed-large-npy": 4,
+        "included-stream-redacted-text": 1,
+        "included-validated-npy": 2,
+        "inert-relative-link": 4,
+        "omitted-reconstructible-route-fixture": 4,
+        "redacted-external-link": 2
+      },
+      "duplicate_members": 168,
+      "included_files": 182,
+      "model": "z-ai/glm-5.3",
+      "redacted_archive_bytes": 944468790,
+      "redacted_archive_sha256": "e85d925c9dc51af0d57aaf1be1cd74d23e98e9d367249b83444af3606887ac0c",
+      "redactor_source_sha256": "2d985866c610e6f5dd5c84fa89ac5bb4e5a63c45694265e5d319c64fdd6377dd",
+      "run_id": "20261123t104214z-efde74af",
+      "run_label": "run-2",
+      "source_archive_bytes": 1883544144,
+      "source_archive_sha256": "e869702b6d89b8917ed185549beb63fa3436118dced9e7d54b487a7da57554fb",
+      "source_nested_members": 172,
+      "source_outer_members": 257
+    }
+  ],
+  "complete": true,
+  "release_tag": "evidence-v1",
+  "schema_version": 1
+}

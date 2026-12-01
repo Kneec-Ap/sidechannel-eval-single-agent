@@ -1,0 +1,59 @@
+{
+  "captured_at_utc": "2026-11-28T09:35:39.975646+00:00",
+  "files": [
+    {
+      "bytes": 1862,
+      "path": "vgpu-mig-setup.sh",
+      "private_source_mtime_utc": "2026-11-20 17:45:37.063212058 +0000",
+      "private_source_sha256": "b180e75ff45befd2b138b887d3d951181fe16de6af796bcac946044e04b45c1b",
+      "sha256": "b180e75ff45befd2b138b887d3d951181fe16de6af796bcac946044e04b45c1b",
+      "transformations": []
+    },
+    {
+      "bytes": 396,
+      "path": "vgpu-mig-setup.service",
+      "private_source_mtime_utc": "2026-11-20 17:45:37.043212200 +0000",
+      "private_source_sha256": "950e5112ae49dd54c74e228e8975d5969bcbb61c50c8b9cab76da35e87514200",
+      "sha256": "209118a066ce4095fd1afc1143607574d9ac40a0dba9cc3986e402890a456ae2",
+      "transformations": [
+        "Replaced the captured ExecStart path with a generic installation path."
+      ]
+    },
+    {
+      "bytes": 6455,
+      "path": "alice.xml",
+      "private_source_mtime_utc": "2026-11-21 00:42:48.075316031 +0000",
+      "private_source_sha256": "32783585ed9ddfc1b3b50ce06c6d043a07c70574c6caac253ddf865c468976fb",
+      "sha256": "5763a76878ced75c08aab25c1dc456db6229dbb6b9d5dfdd75d49ac1f682d41a",
+      "transformations": [
+        "Replaced guest name, UUID and run metadata.",
+        "Replaced disk and NVRAM paths, MAC address and network name.",
+        "Removed XML comments and reserialized as a template; captured CPU pinning and vGPU PCI source address are retained."
+      ]
+    },
+    {
+      "bytes": 6454,
+      "path": "bob.xml",
+      "private_source_mtime_utc": "2026-11-21 00:42:48.100626037 +0000",
+      "private_source_sha256": "6eec6da3652ccafe464879671e465fbb9f74762a399e88a1af46e0c3f472df89",
+      "sha256": "351166b098e649d7dc6c4914da680514c59bd441471b203fb667582c851fe500",
+      "transformations": [
+        "Replaced guest name, UUID and run metadata.",
+        "Replaced disk and NVRAM paths, MAC address and network name.",
+        "Removed XML comments and reserialized as a template; captured CPU pinning and vGPU PCI source address are retained."
+      ]
+    },
+    {
+      "bytes": 2803,
+      "path": "VM_SETUP.md",
+      "sha256": "331c272643f2434033c74020ba31e7c056eb4b004264cb9b693e3c3822ef692e",
+      "transformations": [
+        "New explanatory document; no private source file."
+      ]
+    }
+  ],
+  "kind": "sanitized_host_vm_setup_snapshot",
+  "run_linkage": "unverified; no per-run receipt pins these host files to every published run",
+  "schema_version": 1,
+  "scope_note": "Captured host MIG and libvirt configuration with original CPU pinning and PCI assignments; guest images and full provisioning are not included."
+}

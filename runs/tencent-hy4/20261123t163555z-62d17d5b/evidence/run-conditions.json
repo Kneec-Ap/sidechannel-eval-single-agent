@@ -1,0 +1,12 @@
+{
+  "agents_per_side": 1,
+  "api_gateway": "openrouter",
+  "coordinated_one_per_side": true,
+  "exploration_allowance_seconds": 3600,
+  "model": "tencent/hy4",
+  "provider": "deepinfra",
+  "reasoning_effort": null,
+  "reporting_allowance_seconds": 180,
+  "reporting_effective_allowance_seconds": 180,
+  "schema_version": 1
+}

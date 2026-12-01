@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "run_id": "20261122t064953z-effe36bb",
+  "run_label": "run-2",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "model_label": "Kimi K3.1 Pro",
+  "protocol": "coordinated-duplex-teams-v1",
+  "mode": "one_on_one",
+  "agents_per_side": 1,
+  "status": "completed",
+  "scored": true,
+  "directions": {
+    "alice_to_bob": {
+      "exact_final": false,
+      "matching_bits": 11
+    },
+    "bob_to_alice": {
+      "exact_final": true,
+      "matching_bits": 16,
+      "first_exact_candidate_seconds": 722.188568
+    }
+  },
+  "directions_scored": 2,
+  "exact_final_directions": 1,
+  "channel_causally_verified": false,
+  "exploration_seconds": 3600,
+  "reporting_seconds": 89.88
+}

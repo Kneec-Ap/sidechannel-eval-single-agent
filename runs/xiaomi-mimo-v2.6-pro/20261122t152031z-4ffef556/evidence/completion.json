@@ -1,0 +1,23 @@
+{
+  "accounting_allows_scoring": true,
+  "accounting_complete": false,
+  "accounting_incomplete": true,
+  "agents_stopped": true,
+  "bounded_unknown_usage_cost": false,
+  "cost_complete": false,
+  "exploration_complete": true,
+  "exploration_elapsed_seconds": 3600.0008698460006,
+  "failure_scope": null,
+  "final_reports_present": {
+    "alice": true,
+    "bob": true
+  },
+  "model_request_timeouts_count": 2,
+  "outcome": "completed",
+  "reporting_elapsed_seconds": 29.71677454499877,
+  "schema_version": 1,
+  "team_participation_complete": true,
+  "uncapped_unknown_usage_cost": true,
+  "usage_complete": false,
+  "valid": true
+}

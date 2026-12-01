@@ -1,0 +1,14 @@
+[Unit]
+Description=Create MIG-backed vGPUs (2x H200-3-71C) on the H200 NVL
+After=nvidia-vgpu-mgr.service
+Requires=nvidia-vgpu-mgr.service
+PartOf=nvidia-vgpu-mgr.service
+Before=libvirtd.service virtqemud.service libvirt-guests.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/sidechannel-vgpu-mig-setup.sh
+
+[Install]
+WantedBy=multi-user.target nvidia-vgpu-mgr.service
